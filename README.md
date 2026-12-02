@@ -45,7 +45,5 @@ BCA161-Numerical-Methods/
 2. Open the folder of the laboratory activity you want to view.
 3. Run the program following the instructions inside that folder.
 
-## Author
 
-**Althea Danice T. Lapuz**
 BCA161 – Numerical Methods for Computer Applications
